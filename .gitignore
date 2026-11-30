@@ -1,0 +1,6 @@
+*.log
+*.yml
+modules/
+.env
+AGENTS.md
+.cookie
